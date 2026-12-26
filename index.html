@@ -1,0 +1,71 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#0b0b0d"><meta name="robots" content="noindex,nofollow"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta property="og:locale" content="en_IN"><meta property="og:image:alt" content="FORGE 01 gym concept with black and red industrial design"><meta property="og:type" content="website"><meta property="og:site_name" content="FORGE 01 Fitness"><meta property="og:title" content="FORGE 01 Fitness | Premium Gym in Hyderabad"><meta property="og:description" content="Explore strength, cardio, functional training and recovery spaces in an immersive gym concept."><meta property="og:image" content="https://forge-01-fitness.example/og.webp"><meta property="og:url" content="https://forge-01-fitness.example/"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="FORGE 01 Fitness | Premium Gym in Hyderabad"><meta name="twitter:description" content="An immersive gym walkthrough featuring strength, cardio and training zones."><meta name="twitter:image" content="https://forge-01-fitness.example/og.webp"><link rel="canonical" href="https://forge-01-fitness.example/"><title>FORGE 01 Fitness | Premium Gym in Hyderabad</title><meta name="description" content="Experience FORGE 01 Fitness, a premium gym concept in Hyderabad featuring strength training, cardio, functional training, recovery and trial enquiries."><style id="forge-first-paint">
+/* Critical startup styles are independent of JavaScript or downloaded CSS. */
+:root{color-scheme:dark;--red:#ef293b;--ink:#0b0b0d;--white:#f4f3f1}
+html,body{margin:0;min-height:100%;background:#0b0b0d;color:#f4f3f1;font-family:Arial,Helvetica,sans-serif}
+*{box-sizing:border-box}
+body.loading{overflow:hidden}
+/* Explicit stacking layers: the dark document background must never cover the WebGL canvas. */
+#viewport{position:fixed;inset:0;z-index:0;pointer-events:none}
+main{position:relative;z-index:1}
+body.loading header,body.loading main,body.loading #progress,body.loading #notice{visibility:hidden!important;pointer-events:none!important}
+#loading{position:fixed;inset:0;background:#0b0b0d;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:20;opacity:0;visibility:hidden;transition:opacity .38s ease,visibility .38s}
+body.loading #loading{opacity:1;visibility:visible}
+#loading .loader-dumbbell{width:min(880px,87vw);margin:0;animation:none;filter:drop-shadow(0 12px 14px #000b)}
+#loading .loader-dumbbell svg{display:block;width:100%;height:auto;overflow:visible}
+.load-part{opacity:0;transform-box:fill-box;transform-origin:center;transition:transform .38s cubic-bezier(.12,.72,.27,1.08),opacity .27s}
+.load-part.from-left{transform:translateX(-90px)}.load-part.from-right{transform:translateX(90px)}
+.load-part.arrived{opacity:1;transform:translateX(0)}
+#loading #load-percent{width:min(760px,72vw);text-align:left;padding:0;margin-top:-.65rem;font-family:ForgeCondensed,Arial,sans-serif;font-size:clamp(2rem,5vw,3.6rem);font-weight:700;line-height:.9;font-variant-numeric:tabular-nums;color:#f1f1f0}
+#loading .load-track{width:min(760px,72vw);margin-top:.8rem;background:#222426;height:2px}
+.load-track b{display:block;width:0;height:100%;background:#ef293b;transition:width .25s}
+@media(max-width:760px){#loading .loader-dumbbell{width:92vw}#loading #load-percent,#loading .load-track{width:78vw}}
+@media(prefers-reduced-motion:reduce){#loading,.load-part,.load-track b{transition:none!important}}
+</style>
+<link rel="stylesheet" href="/src/style.css">
+<noscript><style>
+body.loading{overflow:auto}
+body.loading #loading{display:none}
+body.loading header,body.loading main,body.loading #progress,body.loading #notice{visibility:visible!important;pointer-events:auto!important}
+#poster{display:block!important;opacity:1!important}
+</style></noscript></head><body class="loading">
+<div id="viewport" aria-hidden="true"><div id="poster"></div><canvas id="scene"></canvas><div id="shade"></div></div>
+<div id="loading" role="status" aria-label="Loading entrance">
+<div class="loader-dumbbell" aria-hidden="true"><svg viewBox="0 0 900 250" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="chrome" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#292d32"/><stop offset=".14" stop-color="#747a81"/><stop offset=".32" stop-color="#d0d4d6"/><stop offset=".48" stop-color="#9b9ea1"/><stop offset=".65" stop-color="#5e6266"/><stop offset=".88" stop-color="#292b2f"/><stop offset="1" stop-color="#141618"/></linearGradient>
+ <linearGradient id="cast" x1="0" y1="0" x2="0.35" y2="1"><stop stop-color="#53565b"/><stop offset=".08" stop-color="#3b3d40"/><stop offset=".38" stop-color="#242628"/><stop offset=".8" stop-color="#151719"/><stop offset="1" stop-color="#36383a"/></linearGradient>
+ <linearGradient id="bevel" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#696b6c"/><stop offset=".18" stop-color="#333638"/><stop offset=".70" stop-color="#1d1f21"/><stop offset="1" stop-color="#5e6062"/></linearGradient>
+ <pattern id="knurl" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M-2 2L2 -2M0 7L7 0M5 9L9 5M0 0L7 7M-2 5L2 9M5 -2L9 2" stroke="#08090a" stroke-width=".8" opacity=".55"/><path d="M0 6L6 0M1 0L7 6" stroke="#e7e7e7" stroke-width=".45" opacity=".34"/></pattern>
+ <pattern id="metal-grain" width="9" height="5" patternUnits="userSpaceOnUse"><path d="M0 1h5m2 2h2M1 4h2" stroke="#9c9c9c" stroke-width=".35" opacity=".28"/></pattern>
+ <g id="weight-plate"><rect width="23" height="164" rx="4" fill="url(#bevel)"/><rect x="3" y="3" width="17" height="158" rx="3" fill="url(#cast)"/><rect x="3" y="3" width="17" height="158" rx="3" fill="url(#metal-grain)" opacity=".62"/><path d="M4 7v149M19 7v149" stroke="#87898a" stroke-width=".7" opacity=".6"/><path d="M1 50v66" stroke="#121415" opacity=".75" stroke-width="1.2"/></g>
+ <g id="collar"><rect width="19" height="47" rx="4" fill="url(#chrome)"/><rect x="3" y="2" width="13" height="43" rx="3" fill="url(#metal-grain)" opacity=".65"/><path d="M4 2v43M15 2v43" stroke="#515457" stroke-width=".8"/></g>
+</defs>
+<ellipse cx="450" cy="224" rx="356" ry="10" fill="#050506" opacity=".48"/>
+<rect x="63" y="117" width="774" height="16" rx="4" fill="url(#chrome)"/><rect x="63" y="117" width="774" height="16" rx="4" fill="url(#metal-grain)"/>
+<rect x="314" y="116" width="272" height="18" rx="2" fill="url(#chrome)"/><rect x="318" y="116" width="264" height="18" fill="url(#knurl)"/>
+<rect x="213" y="114" width="104" height="22" rx="3" fill="url(#chrome)"/><rect x="583" y="114" width="104" height="22" rx="3" fill="url(#chrome)"/>
+<g class="load-part from-left" data-threshold="10"><use href="#weight-plate" x="282" y="43"/></g>
+<g class="load-part from-right" data-threshold="20"><use href="#weight-plate" x="595" y="43"/></g>
+<g class="load-part from-left" data-threshold="35"><use href="#weight-plate" x="259" y="43"/></g>
+<g class="load-part from-right" data-threshold="50"><use href="#weight-plate" x="618" y="43"/></g>
+<g class="load-part from-left" data-threshold="65"><use href="#weight-plate" x="236" y="43"/></g>
+<g class="load-part from-right" data-threshold="80"><use href="#weight-plate" x="641" y="43"/></g>
+<g class="load-part from-left" data-threshold="90"><use href="#collar" x="217" y="101.5"/></g>
+<g class="load-part from-right" data-threshold="100"><use href="#collar" x="664" y="101.5"/></g>
+</svg></div><div id="load-percent" aria-hidden="true">0%</div><div class="load-track"><b id="load-fill"></b></div></div><header class="floating-header"><a class="brand" href="#entrance" aria-label="Forge 01 Fitness home">FORGE<span>01</span><small>FITNESS</small></a><a class="visit" href="#join">Book a trial</a></header>
+<main>
+<section id="entrance" data-scene="0"><div class="copy"><p class="eyebrow">THE FORGE / FITNESS CLUB</p><h1>BUILT FOR<br>THE <em>WORK.</em></h1><p class="lead">A space for strength, focus and the discipline to show up.</p><a class="cta" href="#barbell">Step inside</a></div></section>
+<section id="barbell" data-scene="1"><div class="copy"><p class="eyebrow">BARBELL WEIGHTLIFTING</p><h2>BUILD<br><em>POWER.</em></h2><p class="lead">Compound lifts build full-body strength and help support healthy body composition.</p></div></section>
+<section id="weights" data-scene="2" class="copy-right"><div class="copy"><p class="eyebrow">DUMBBELL TRAINING</p><h2>BUILD<br><em>MUSCLE.</em></h2><p class="lead">Dumbbells train individual muscles, improve coordination and help build balanced strength.</p></div></section>
+<section id="cardio" data-scene="3"><div class="copy"><p class="eyebrow">TREADMILL CARDIO</p><h2>BUILD<br><em>ENDURANCE.</em></h2><p class="lead">Walking or running builds cardiovascular fitness and helps improve stamina at your own pace.</p></div></section>
+<section id="cycling" data-scene="4" class="copy-right"><div class="copy"><p class="eyebrow">INDOOR CYCLING & ROWING</p><h2>FIND<br>YOUR <em>PACE.</em></h2><p class="lead">Indoor cycling develops cardiovascular endurance with adjustable resistance. Rowing trains both upper and lower body.</p></div></section>
+<section id="machines" data-scene="5"><div class="copy"><p class="eyebrow">CABLE & RESISTANCE MACHINES</p><h2>CONTROL<br>EVERY <em>REP.</em></h2><p class="lead">Cable training supports controlled movement across a range of exercises. Leg press and pulldown stations target specific muscle groups.</p></div></section>
+<section id="functional" data-scene="6" class="copy-right"><div class="copy"><p class="eyebrow">KETTLEBELL & FUNCTIONAL TRAINING</p><h2>MOVE<br><em>BETTER.</em></h2><p class="lead">Kettlebells and functional exercises build coordination, grip strength and stability for everyday movement.</p></div></section>
+<section id="boxing" data-scene="7"><div class="copy"><p class="eyebrow">BOXING & CONDITIONING</p><h2>TRAIN<br>YOUR <em>FOCUS.</em></h2><p class="lead">Heavy-bag sessions develop timing, footwork and cardio conditioning at a pace suited to your experience.</p></div></section>
+<section id="recovery" data-scene="8" class="copy-right"><div class="copy"><p class="eyebrow">MOBILITY & RECOVERY</p><h2>RESET.<br><em>REPEAT.</em></h2><p class="lead">Stretching, mobility work and foam rolling help you prepare for training and finish sessions comfortably.</p></div></section>
+<section id="coaching" data-scene="9"><div class="copy"><p class="eyebrow">PERSONAL COACHING</p><h2>TRAIN<br><em>SMARTER.</em></h2><p class="lead">Meet the team in our member office. Discuss your goals, choose a training plan and prepare for your first session.</p></div></section>
+<section id="visit" data-scene="10" class="copy-right"><div class="copy hours-copy"><p class="eyebrow">OPENING HOURS</p><h2 class="hours-primary">5 AM – 10 PM</h2><p class="hours-day">Monday – Saturday</p><h3 class="hours-secondary">7 AM – 12 PM</h3><p class="hours-day">Sunday</p><div class="location-heading">HYDERABAD</div><p class="hours-location">Telangana, India · Concept location</p><a class="cta" href="#join">Book a trial</a></div></section>
+<section id="join" data-scene="11"><div class="copy join-copy"><p class="eyebrow">YOUR FIRST SESSION</p><h2>YOUR<br><em>TURN.</em></h2><p class="lead">Speak to our member desk to enquire or request a trial visit.</p><form id="enquiry-form"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required maxlength="80" placeholder="Full name"><label for="contact">Phone number</label><input id="contact" name="contact" type="tel" inputmode="tel" autocomplete="tel" required placeholder="Your mobile number"><label for="visit-date">Preferred visit date</label><input id="visit-date" name="visit-date" type="date" required><label for="slot">Preferred time</label><select id="slot" name="slot"><option>Any open time</option><option>Morning</option><option>Afternoon</option><option>Evening</option></select><label for="interest">Training interest</label><select id="interest" name="interest" required><option value="">Select your interest</option><option>Free trial / gym tour</option><option>Strength training</option><option>Cardio & fitness</option><option>Personal coaching</option><option>Membership enquiry</option></select><button class="cta" type="submit">Request a visit</button><p id="form-result" role="status"></p><p class="demo">CONCEPT WEBSITE · ENQUIRY DEMO ONLY</p></form></div></section>
+</main>
+<div id="progress" aria-hidden="true"><i></i></div><div id="notice" role="status"></div>
+<script type="module" src="/src/main.js" onerror="document.body.classList.add('fallback');document.body.classList.remove('loading');document.getElementById('notice').textContent='3D unavailable · concept image view';document.getElementById('notice').classList.add('visible')"></script></body></html>

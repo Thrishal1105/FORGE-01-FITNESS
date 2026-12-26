@@ -1,0 +1,18 @@
+CC0 original GLB assets (Mint): https://mint.gg/free-3d-models/squat-rack
+https://mint.gg/free-3d-models/dumbbell-rack
+https://mint.gg/free-3d-models/gym-treadmill
+https://mint.gg/free-3d-models/adjustable-weight-bench
+https://mint.gg/free-3d-models/olympic-barbell
+CC0 Poly Haven material assets: https://polyhaven.com/a/rubber_tiles
+https://polyhaven.com/a/concrete_wall_005
+https://polyhaven.com/license
+Original generated concept image: FORGE 01 Fitness exterior and interior design.
+https://polyhaven.com/a/modern_evening_street (CC0 HDRI)
+https://polyhaven.com/a/potted_plant_01 (CC0)
+Barlow Condensed, SIL Open Font License (fonts/OFL.txt).
+Original generated FORGE 01 photographic-style wall artwork: strength, dumbbell and cardio poses.
+3DAssets.dev mechanical power rack (CC0): https://3dassets.dev/assets/gym-and-fitness-studio-power-rack-f687de8e
+FORGE 01 original mechanical rack, modeled and ambient-occlusion baked offline specifically for this prototype. No external gym rack model is used in the hero station.
+Additional CC0 machine and accessories assets: https://3dassets.dev/packs/gym-and-fitness-studio
+Additional original generated photographic wall mural artwork: cycling, cable, boxing and recovery.
+Anton via Fontsource, SIL Open Font License (fonts/ANTON-LICENSE.txt). Original turned equipment and procedural material textures. Die glyph outlines derived from Barlow Condensed Bold (fonts/OFL.txt).
